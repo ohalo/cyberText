@@ -1,0 +1,3 @@
+http://example.com/2026/12/24/hello-world/
+http://example.com/privacy/index.html
+http://example.com/
